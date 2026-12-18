@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <!-- TEST COPY: remove this line before connecting the domain -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daraa Tribes | Moroccan Desert Blues &amp; Tribal Fusion</title>
+    <meta name="description" content="Moroccan desert blues band from the oasis of Tagounite in the Draa Valley. Tribal fusion and Saharan blues: music, videos, tour dates and booking.">
+    <link rel="canonical" href="https://www.daraatribes.com/">
+    <meta name="theme-color" content="#1A1817">
+
+    <!-- Icons -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+    <!-- Link previews (WhatsApp, Facebook, X, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Daraa Tribes">
+    <meta property="og:title" content="Daraa Tribes | Moroccan Desert Blues &amp; Tribal Fusion">
+    <meta property="og:description" content="Desert blues from the oasis of Tagounite, Morocco. Music, videos, tour dates and booking.">
+    <meta property="og:url" content="https://www.daraatribes.com/">
+    <meta property="og:image" content="https://www.daraatribes.com/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Daraa Tribes musicians playing in the palm grove of Tagounite">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Tells Google this is a Moroccan music group (not the Syrian city of Daraa) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicGroup",
+      "name": "Daraa Tribes",
+      "url": "https://www.daraatribes.com/",
+      "image": "https://www.daraatribes.com/og-image.jpg",
+      "description": "Moroccan desert blues band from the oasis of Tagounite in the Draa Valley, blending tribal music and Saharan blues.",
+      "genre": ["Desert blues", "World music", "Tribal fusion"],
+      "foundingDate": "2014",
+      "award": "Visa For Music laureate (2017)",
+      "foundingLocation": { "@type": "Place", "name": "Tagounite, Morocco" },
+      "member": [
+        { "@type": "Person", "name": "Rachid Berazougui" },
+        { "@type": "Person", "name": "Mustapha Aqermim" },
+        { "@type": "Person", "name": "Abdelhafid Ami" },
+        { "@type": "Person", "name": "Abdelkebir Saadi" }
+      ],
+      "email": "daraa.tribes@gmail.com",
+      "sameAs": [
+        "https://open.spotify.com/artist/1hEXYUp6EfNSPICIwe4xZg",
+        "https://music.apple.com/artist/daraa-tribes/1232213266",
+        "https://www.youtube.com/@daraatribes",
+        "https://www.instagram.com/daraatribes/",
+        "https://www.facebook.com/daraa.tribes/"
+      ]
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS, prebuilt (see D:\Daraa Web\build\tailwind.config.js) -->
+    <link rel="stylesheet" href="tailwind.css">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- A refresh always starts at the top of the page.
+         Menu links still scroll to their section, but the #section is taken out of
+         the address bar afterwards, so a refresh does not jump back down.
+         A shared link with a #section (e.g. /#booking) still opens on that section. -->
+    <script>
+        (function () {
+            if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+            if (!location.hash) {
+                window.scrollTo(0, 0);
+                window.addEventListener('load', function () { window.scrollTo(0, 0); });
+            } else {
+                // Opened on a #section: once there, drop it so the next refresh starts at the top
+                window.addEventListener('load', function () {
+                    setTimeout(function () { history.replaceState(null, '', location.pathname + location.search); }, 800);
+                });
+            }
+            document.addEventListener('click', function (e) {
+                const a = e.target.closest && e.target.closest('a[href^="#"]');
+                if (!a) return;
+                setTimeout(function () { history.replaceState(null, '', location.pathname + location.search); }, 0);
+            });
+        })();
+    </script>
+</head>
+<body class="bg-[#F5F2EB] dark:bg-desert-900 text-gray-900 dark:text-white font-body antialiased overflow-x-hidden selection:bg-desert-500 selection:text-white">
+
+    <!-- Loading Screen (Simple) -->
+    <div id="loader" class="fixed inset-0 z-50 bg-desert-900 flex items-center justify-center transition-opacity duration-1000">
+        <h2 class="text-4xl font-display font-bold tracking-widest text-accent animate-pulse">DARAA TRIBES</h2>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 py-6 px-8 flex justify-between items-center">
+        <a href="#hero" class="whitespace-nowrap text-2xl font-display font-bold tracking-widest text-gray-900 dark:text-white hover:text-accent transition-colors">DARAA TRIBES</a>
+        
+        <!-- Desktop Menu -->
+                <div class="hidden lg:flex space-x-8 text-sm font-semibold tracking-wider items-center">
+            <a href="#about" class="hover:text-accent transition-colors">ABOUT</a>
+            <a href="#music" class="hover:text-accent transition-colors">MUSIC</a>
+            <a href="#shows" class="hover:text-accent transition-colors">SHOWS</a>
+            <a href="#videos" class="hover:text-accent transition-colors">VIDEOS</a>
+            <a href="#tour" class="hover:text-accent transition-colors">HISTORY</a>
+            <a href="#booking" class="nav-cta">BOOKING</a>
+            <button type="button" class="lang-toggle" aria-label="Voir le site en français">FR</button>
+            <button id="theme-toggle" class="hover:text-accent transition-colors text-lg" aria-label="Toggle Dark/Light Mode">
+                <i class="fas fa-sun" id="theme-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" aria-label="Open menu" aria-controls="mobile-menu" class="lg:hidden text-2xl focus:outline-none z-50">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+
+    <!-- Sticky Social Bar (Desktop) -->
+    <div class="fixed left-6 top-1/2 -translate-y-1/2 z-50 hidden xl:flex flex-col gap-4">
+        <div class="w-[1px] h-12 bg-black/15 dark:bg-white/20 mx-auto mb-2"></div>
+        <a href="https://open.spotify.com/artist/1hEXYUp6EfNSPICIwe4xZg" target="_blank" rel="noopener" aria-label="Spotify" class="text-gray-500 dark:text-gray-400 hover:text-[#1DB954] hover:scale-110 hover:translate-x-1 transition-all duration-300">
+            <i class="fab fa-spotify text-xl"></i>
+        </a>
+        <a href="https://music.apple.com/artist/daraa-tribes/1232213266" target="_blank" rel="noopener" aria-label="Apple Music" class="text-gray-500 dark:text-gray-400 hover:text-[#FA243C] hover:scale-110 hover:translate-x-1 transition-all duration-300">
+            <i class="fab fa-apple text-xl"></i>
+        </a>
+        <a href="https://www.facebook.com/daraa.tribes/" target="_blank" rel="noopener" aria-label="Facebook" class="text-gray-500 dark:text-gray-400 hover:text-[#1877F2] hover:scale-110 hover:translate-x-1 transition-all duration-300">
+            <i class="fab fa-facebook-f text-xl"></i>
+        </a>
+        <a href="https://www.youtube.com/@daraatribes?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube" class="text-gray-500 dark:text-gray-400 hover:text-[#FF0000] hover:scale-110 hover:translate-x-1 transition-all duration-300">
+            <i class="fab fa-youtube text-xl"></i>
+        </a>
+        <a href="https://www.instagram.com/daraatribes/" target="_blank" rel="noopener" aria-label="Instagram" class="text-gray-500 dark:text-gray-400 hover:text-[#E1306C] hover:scale-110 hover:translate-x-1 transition-all duration-300">
+            <i class="fab fa-instagram text-xl"></i>
+        </a>
+        <div class="w-[1px] h-12 bg-black/15 dark:bg-white/20 mx-auto mt-2"></div>
+    </div>
+
+
+    <!-- Mobile Menu Overlay -->
+        <div id="mobile-menu" class="fixed inset-0 z-30 bg-[#F5F2EB] dark:bg-desert-900 flex flex-col items-center justify-center space-y-8 opacity-0 pointer-events-none transition-all duration-300 text-xl font-display font-bold tracking-widest translate-x-full">
+        <button id="theme-toggle-mobile" aria-label="Toggle Dark/Light Mode" class="mobile-link hover:text-accent transition-colors mb-4 text-3xl">
+            <i class="fas fa-sun" id="theme-icon-mobile"></i>
+        </button>
+        <button type="button" class="lang-toggle lang-toggle--mobile" aria-label="Voir le site en français">FR</button>
+        <a href="#about" class="mobile-link hover:text-accent transition-colors">ABOUT</a>
+        <a href="#music" class="mobile-link hover:text-accent transition-colors">MUSIC</a>
+        <a href="#shows" class="mobile-link hover:text-accent transition-colors">SHOWS</a>
+        <a href="#videos" class="mobile-link hover:text-accent transition-colors">VIDEOS</a>
+        <a href="#tour" class="mobile-link hover:text-accent transition-colors">HISTORY</a>
+        <a href="#booking" class="mobile-link hover:text-accent transition-colors">BOOKING</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative h-screen flex items-end justify-center overflow-hidden">
+        <!-- Background: faces sit in the upper half, so the text goes at the bottom -->
+        <div class="absolute inset-0 z-0">
+            <div class="hero-shade absolute inset-0 z-10"></div>
+            <img src="hero.jpg" alt="Daraa Tribes musicians playing in the palm grove of Tagounite" class="w-full h-full object-cover scale-105 hero-bg" style="object-position:50% 30%">
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto pb-16 md:pb-20">
+            <h1 class="hero-title text-4xl sm:text-5xl md:text-6xl lg:text-[5rem] leading-[0.95] font-display font-black tracking-tighter mb-6 opacity-0 translate-y-10">
+                <span class="text-white drop-shadow-md">DARAA TRIBES</span><br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-desert-500 to-[#e89a58] drop-shadow-sm">Tribal Fusion &<br>Saharan Blues</span>
+            </h1>
+            <p class="hero-subtitle text-lg sm:text-xl md:text-2xl text-gray-200 font-light mb-10 opacity-0 translate-y-5 tracking-wide drop-shadow-md">
+                From the Oasis of Tagounite to the World.
+            </p>
+            <div class="hero-cta opacity-0">
+                <a href="#music" class="inline-block bg-[#C17750] hover:bg-[#e89a58] text-white font-bold py-4 px-12 rounded-full transition-all hover:scale-105 shadow-[0_4px_15px_rgba(0,0,0,0.3)] hover:shadow-[0_0_25px_rgba(230,161,92,0.6)] tracking-widest text-sm">
+                    LISTEN NOW
+                </a>
+                <a href="#booking-form" class="hero-cta-2 inline-block font-bold py-4 px-10 rounded-full tracking-widest text-sm">
+                    BOOK THE BAND
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <!-- About Section (Bio) -->
+    <!-- About Section (Biography) -->
+    <section id="about" class="py-16 md:py-32 px-5 md:px-8 max-w-7xl mx-auto overflow-hidden">
+        
+        <!-- Part 1 -->
+        <div class="flex flex-col md:flex-row items-center justify-center gap-12 md:gap-24 mb-24">
+            <div class="md:w-1/2 about-text flex flex-col items-center md:items-start text-center md:text-left">
+                <h2 class="text-3xl md:text-5xl font-display font-bold tracking-[0.2em] mb-2 text-gray-900 dark:text-white uppercase">Biography</h2>
+                
+                <div class="flex items-center gap-3 mb-8">
+                    <span class="text-accent text-sm tracking-[0.3em] font-serif uppercase">Daraa Tribes</span>
+                    <svg class="w-2.5 h-2.5 text-accent" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L22 12L12 22L2 12L12 2Z"></path></svg>
+                </div>
+                
+                <p class="text-gray-700 dark:text-gray-300 font-serif leading-loose text-sm md:text-base mb-6">
+                    <strong>Daraa Tribes</strong> is a desert music band from Tagounite, an oasis town in Morocco's Daraa River Valley. Each member comes from a different tribe and brings their own musical tradition, and together they blend traditional tribal music with Saharan blues.
+                </p>
+                <p class="text-gray-600 dark:text-gray-400 font-serif leading-loose text-sm md:text-base">
+                    The result is a sound that could only come from the oases of the North African Sahara: Gnawa rhythms, Sahrawi, Amazigh, Regaga and Lkaaba traditions, with touches of blues and rock. Percussion, guitars and voices meet in Darija, Hassani and Tamazight, a multilingual expression of the many peoples of the valley.
+                </p>
+
+                <!-- Band facts -->
+                <div class="band-facts">
+                    <div class="fact"><i class="fa-solid fa-location-dot"></i><div><span>Origin</span><p>Tagounite, Morocco</p></div></div>
+                    <div class="fact"><i class="fa-solid fa-music"></i><div><span>Genres</span><p>World, Desert Blues, Tribal</p></div></div>
+                    <div class="fact"><i class="fa-solid fa-hourglass-half"></i><div><span>Active since</span><p>2014</p></div></div>
+                    <div class="fact"><i class="fa-solid fa-compact-disc"></i><div><span>Label</span><p>Coral Riff</p></div></div>
+                </div>
+            </div>
+
+            <div class="md:w-1/2 about-img flex justify-center md:justify-end">
+                <div class="relative group w-full max-w-lg">
+                    <div class="absolute -inset-4 border-2 border-accent/20 rounded-lg group-hover:border-accent/60 transition-colors duration-500"></div>
+                    <img src="about-2.jpg" srcset="about-2-sm.jpg 700w, about-2.jpg 1400w" sizes="(min-width: 768px) 45vw, 100vw" alt="Rachid Berazougui playing guitar on stage" class="w-full h-auto object-cover rounded-lg shadow-[0_20px_50px_rgba(0,0,0,0.5)] relative z-10 transition-transform duration-700 hover:scale-[1.02] grayscale hover:grayscale-0">
+                </div>
+            </div>
+        </div>
+
+        <!-- Part 2 -->
+        <div class="flex flex-col-reverse md:flex-row items-center justify-center gap-12 md:gap-24 mb-32">
+            <div class="md:w-1/2 about-img-2 flex justify-center md:justify-start">
+                <div class="relative group w-full max-w-lg">
+                    <!-- Just another image from the list for variety -->
+                    <img src="about-1.jpg" srcset="about-1-sm.jpg 700w, about-1.jpg 1400w" sizes="(min-width: 768px) 45vw, 100vw" alt="Balkhir Razgui singing and playing percussion on stage" class="w-full h-auto object-cover rounded-lg shadow-[0_20px_50px_rgba(0,0,0,0.5)] relative z-10 transition-transform duration-700 hover:scale-[1.02] grayscale hover:grayscale-0 mask-image-fade">
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 about-text-2 flex flex-col items-center md:items-start text-center md:text-left">
+                <p class="text-gray-700 dark:text-gray-300 font-serif leading-loose text-lg md:text-xl italic">
+                    "Daraa Tribes sings in Darija, Hassani and Tamazight, the languages of the many peoples of the Daraa Valley."
+                </p>
+                <div class="w-12 h-[1px] bg-accent/50 my-6 mx-auto md:mx-0"></div>
+                <p class="text-gray-600 dark:text-gray-400 font-serif leading-loose text-sm md:text-base">
+                    On stage, their energy, emotional power and ceremonial feel turn every show into a shared ritual of connection and rhythm.
+                </p>
+                <p class="text-gray-600 dark:text-gray-400 font-serif leading-loose text-sm md:text-base mt-4">
+                    The band was co-founded by singer and percussionist <strong class="text-gray-800 dark:text-gray-200">Balkhir Razgui</strong> (1994&ndash;2024), whose powerful voice and djembe shaped its early sound. He passed away in July 2024, and his voice lives on in every song.
+                </p>
+            </div>
+        </div>
+
+        <!-- Part 3: The Name Meaning -->
+        <div class="name-meaning-card w-full max-w-5xl mx-auto text-center border border-black/10 dark:border-white/10 bg-black/5 dark:bg-white/5 rounded-2xl px-6 py-8 md:px-12 md:py-10 shadow-2xl relative overflow-hidden group opacity-0 translate-y-10 scale-95">
+            <div class="absolute inset-0 bg-gradient-to-br from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            
+            <h4 class="text-gray-600 dark:text-gray-400 text-xs md:text-sm tracking-[0.3em] uppercase mb-6 relative z-10">The Group's Name Speaks For Itself</h4>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-6 relative z-10">
+                <div>
+                    <h2 class="text-4xl md:text-6xl font-display font-black text-transparent bg-clip-text bg-gradient-to-r from-[#C17750] to-[#E6A15C] mb-2 tracking-wider drop-shadow-sm">DARAA</h2>
+                    <p class="text-gray-700 dark:text-gray-300 font-serif text-sm md:text-base tracking-widest uppercase">The valley from which they come.</p>
+                </div>
+                <div>
+                    <h2 class="text-4xl md:text-6xl font-display font-black text-transparent bg-clip-text bg-gradient-to-r from-[#E6A15C] to-[#C17750] mb-2 tracking-wider drop-shadow-sm">TRIBES</h2>
+                    <p class="text-gray-700 dark:text-gray-300 font-serif text-sm md:text-base tracking-widest uppercase">The people and spirits they represent.</p>
+                </div>
+            </div>
+            
+            <div class="w-24 h-[1px] bg-black/15 dark:bg-white/20 mx-auto mb-6 relative z-10"></div>
+            
+            <p class="text-gray-700 dark:text-gray-200 text-xs md:text-base font-light tracking-[0.2em] leading-loose uppercase relative z-10">
+                Coming together to build a modern nomadic soundscape<br class="hidden md:block"> that crosses borders and generations.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Music Section -->
+    <section id="music" class="py-16 md:py-24 px-5 md:px-8 bg-[#EAE6DF] dark:bg-[#141211] border-y border-black/5 dark:border-white/5 overflow-hidden">
+        <div class="max-w-6xl mx-auto flex flex-col items-center">
+            <div class="text-center mb-12 section-header opacity-0 translate-y-10">
+                <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">Listen</h2>
+                <h3 class="text-4xl md:text-6xl font-display font-bold text-gray-900 dark:text-white tracking-widest">LATEST RELEASE</h3>
+                <div class="w-16 h-1 bg-gradient-to-r from-[#C17750] to-[#E6A15C] mx-auto mt-6"></div>
+            </div>
+
+            <!-- Music Player -->
+            <div class="single-player">
+                <div id="album-cover-play" class="sp-cover" role="button" tabindex="0" aria-label="Play Ragsa">
+                    <img src="hero.jpg" alt="Daraa Tribes playing in the palm grove of Tagounite" style="object-position:50% 40%">
+                    <span class="sp-cover-play"><i class="fa-solid fa-play"></i></span>
+                </div>
+
+                <div class="sp-body">
+                    <p class="sp-kicker">From the EP Torat Vol. 1 &middot; 2024</p>
+                    <h4 class="sp-title">Ragsa</h4>
+                    <p class="sp-artist">Daraa Tribes</p>
+
+                    <div class="sp-controls">
+                        <button id="main-play-btn" class="sp-play" aria-label="Play or pause Ragsa">
+                            <svg id="play-icon" class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.29-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/></svg>
+                            <svg id="pause-icon" class="w-6 h-6 hidden" fill="currentColor" viewBox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+                        </button>
+                        <div class="sp-progress-wrap">
+                            <div id="progress-container" class="sp-progress" title="Seek">
+                                <div id="progress-bar" class="sp-progress-bar"></div>
+                            </div>
+                            <div class="sp-times">
+                                <span id="time-current">0:00</span>
+                                <span class="sp-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                                <span id="time-total">3:14</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="sp-listen-label">Listen on</p>
+                    <div class="sp-links">
+                        <a href="https://open.spotify.com/album/1sx5yLuD498hka9G035nSt" target="_blank" rel="noopener" class="sp-link sp-spotify"><i class="fab fa-spotify"></i><span>Spotify</span></a>
+                        <a href="https://music.apple.com/artist/daraa-tribes/1232213266" target="_blank" rel="noopener" class="sp-link sp-apple"><i class="fab fa-apple"></i><span>Apple Music</span></a>
+                        <a href="https://www.youtube.com/watch?v=E8M6X-7hLWQ" target="_blank" rel="noopener" class="sp-link sp-youtube"><i class="fab fa-youtube"></i><span>YouTube</span></a>                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hidden YouTube iframe for audio -->
+        <div id="hidden-player" class="hidden"></div>
+    </section>
+
+    <!-- Upcoming Shows: each row hides itself once its data-end date has passed; the first one left gets a NEXT SHOW badge -->
+    <section id="shows" class="py-20 md:py-28 px-5 md:px-8 bg-[#F5F2EB] dark:bg-desert-900 overflow-hidden">
+        <div class="upcoming max-w-5xl mx-auto">
+            <div class="text-center mb-10">
+                <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">On tour</h2>
+                <h3 class="text-4xl md:text-6xl font-display font-bold text-gray-900 dark:text-white tracking-widest">UPCOMING SHOWS</h3>
+            </div>
+            <ul class="show-list">
+                <li class="show" data-end="2026-12-06">
+                    <div class="show-date"><span class="show-day">03–06</span><span class="show-month">Dec 2026</span></div>
+                    <div class="show-info"><p class="show-name">Zamane Festival</p><p class="show-place">M'Hamid El Ghizlane · Morocco</p></div>
+                    <a class="show-btn show-btn--ticket" href="https://www.wanaut.com/en/a/zamane" target="_blank" rel="noopener">Tickets</a>
+                </li>
+                <li class="show" data-end="2027-02-04">
+                    <div class="show-date"><span class="show-day">04</span><span class="show-month">Feb 2027</span></div>
+                    <div class="show-info"><p class="show-name">Black History Month Torino</p><p class="show-place">Turin · Italy</p></div>
+                    <a class="show-btn" href="https://www.blackhistorymonthtorino.it/" target="_blank" rel="noopener">Festival</a>
+                </li>
+                <li class="show" data-end="2027-03-13">
+                    <div class="show-date"><span class="show-day">13</span><span class="show-month">Mar 2027</span></div>
+                    <div class="show-info"><p class="show-name">Grounds</p><p class="show-place">Rotterdam · Netherlands</p></div>
+                    <a class="show-btn show-btn--ticket" href="https://grounds.stager.co/shop/default/events/111687696" target="_blank" rel="noopener">Tickets</a>
+                </li>
+                <li class="show" data-end="2027-07-24">
+                    <div class="show-date"><span class="show-day">24</span><span class="show-month">Jul 2027</span></div>
+                    <div class="show-info"><p class="show-name">Woodburner</p><p class="show-place">Calthorpe Garden · London · UK</p></div>
+                    <a class="show-btn show-btn--ticket" href="https://www.woodburnermusic.co.uk/events/2027/7/24/daraa-tribes" target="_blank" rel="noopener">Tickets</a>
+                </li>
+            </ul>
+            <p class="show-cta">Want Daraa Tribes at your festival? <a href="#booking-form">Booking <i class="fa-solid fa-arrow-right"></i></a></p>
+            <p class="show-empty">New dates coming soon. <a href="#booking">Booking enquiries</a></p>
+        </div>
+    </section>
+
+    <!-- Videos Section -->
+    <section id="videos" class="py-16 md:py-24 px-5 md:px-8 bg-white dark:bg-black overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 section-header opacity-0">
+                <h2 class="text-accent font-display tracking-widest text-sm mb-2">WATCH</h2>
+                <h3 class="text-4xl md:text-5xl font-display font-bold">OFFICIAL & LIVE VIDEOS</h3>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Official Videos Column (clips from the band's own channel) -->
+                <div class="space-y-8">
+                    <h4 class="text-center text-xl font-display font-bold text-gray-700 dark:text-gray-300 mb-6">Official Videos</h4>
+
+                    <figure class="video-card opacity-0">
+                        <div class="rounded-xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10">
+                            <button type="button" class="yt-facade w-full aspect-video" data-yt="_y1zuxLN8IE" aria-label="Play: Daraa Tribes - Lakbayl (The Tribes) Official Music Video"><img src="https://i.ytimg.com/vi/_y1zuxLN8IE/hqdefault.jpg" alt="Daraa Tribes - Lakbayl (The Tribes) Official Music Video" loading="lazy"><span class="yt-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span></button>
+                        </div>
+                        <figcaption class="video-caption"><strong>Lakbayl (The Tribes)</strong><span>Official Music Video</span></figcaption>
+                    </figure>
+
+                    <figure class="video-card opacity-0">
+                        <div class="rounded-xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10">
+                            <button type="button" class="yt-facade w-full aspect-video" data-yt="e1ZxOA-foQ4" aria-label="Play: Daraa Tribes - Bshara (Official Lyric Video)"><img src="https://i.ytimg.com/vi/e1ZxOA-foQ4/hqdefault.jpg" alt="Daraa Tribes - Bshara (Official Lyric Video)" loading="lazy"><span class="yt-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span></button>
+                        </div>
+                        <figcaption class="video-caption"><strong>Bshara</strong><span>Official Lyric Video · Torat Vol. 1</span></figcaption>
+                    </figure>
+
+                    <figure class="video-card opacity-0">
+                        <div class="rounded-xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10">
+                            <button type="button" class="yt-facade w-full aspect-video" data-yt="Cxs-u8omIyQ" aria-label="Play: Daraa Tribes - Sahara (Official Video)"><img src="https://i.ytimg.com/vi/Cxs-u8omIyQ/hqdefault.jpg" alt="Daraa Tribes - Sahara (Official Video)" loading="lazy"><span class="yt-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span></button>
+                        </div>
+                        <figcaption class="video-caption"><strong>Sahara</strong><span>Official Video</span></figcaption>
+                    </figure>
+                </div>
+
+                <!-- Live Videos Column (most watched live performances) -->
+                <div class="space-y-8">
+                    <h4 class="text-center text-xl font-display font-bold text-gray-700 dark:text-gray-300 mb-6">Live Videos</h4>
+
+                    <figure class="video-card opacity-0">
+                        <div class="rounded-xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10">
+                            <button type="button" class="yt-facade w-full aspect-video" data-yt="4ehdE__VGL0" aria-label="Play: Daraa Tribes - Hasna ya Leila - Live at Afrikafestival Hertme 2019"><img src="https://i.ytimg.com/vi/4ehdE__VGL0/hqdefault.jpg" alt="Daraa Tribes - Hasna ya Leila - Live at Afrikafestival Hertme 2019" loading="lazy"><span class="yt-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span></button>
+                        </div>
+                        <figcaption class="video-caption"><strong>Hasna Ya Leila</strong><span>Live at Afrikafestival Hertme 2019 · Netherlands</span></figcaption>
+                    </figure>
+
+                    <figure class="video-card opacity-0">
+                        <div class="rounded-xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10">
+                            <button type="button" class="yt-facade w-full aspect-video" data-yt="Cp-jOoXK0QA" aria-label="Play: Daraa Tribes - Yogi Biha - Live at Les Hebdos de l'été, Florac"><img src="https://i.ytimg.com/vi/Cp-jOoXK0QA/hqdefault.jpg" alt="Daraa Tribes - Yogi Biha - Live at Les Hebdos de l'été, Florac" loading="lazy"><span class="yt-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span></button>
+                        </div>
+                        <figcaption class="video-caption"><strong>Yogi Biha</strong><span>Live at Les Hebdos de l'été, Florac · France</span></figcaption>
+                    </figure>
+
+                    <figure class="video-card opacity-0">
+                        <div class="rounded-xl overflow-hidden shadow-2xl border border-black/10 dark:border-white/10">
+                            <button type="button" class="yt-facade w-full aspect-video" data-yt="JfEWIzyiuBc" aria-label="Play: Daraa Tribes - Lila - Live at Afrikafestival Hertme 2019"><img src="https://i.ytimg.com/vi/JfEWIzyiuBc/hqdefault.jpg" alt="Daraa Tribes - Lila - Live at Afrikafestival Hertme 2019" loading="lazy"><span class="yt-play" aria-hidden="true"><i class="fa-solid fa-play"></i></span></button>
+                        </div>
+                        <figcaption class="video-caption"><strong>Lila</strong><span>Live at Afrikafestival Hertme 2019 · Netherlands</span></figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 mt-14">
+                <a href="https://www.youtube.com/@daraatribes/videos" target="_blank" rel="noopener" class="video-more"><i class="fab fa-youtube"></i> All videos</a>
+                <a href="https://www.youtube.com/@daraatribes/playlists" target="_blank" rel="noopener" class="video-more"><i class="fa-solid fa-list"></i> Live performances &amp; playlists</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Band Section -->
+    <section id="band" class="py-16 md:py-24 px-5 md:px-8 bg-[#EAE6DF] dark:bg-[#141211] overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 section-header opacity-0">
+                <h2 class="text-accent font-display tracking-widest text-sm mb-2">THE TRIBE</h2>
+                <h3 class="text-4xl md:text-5xl font-display font-bold">MEET THE BAND</h3>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+                <!-- Member 1 -->
+                <div class="album-card member-card group relative overflow-hidden rounded-xl opacity-0" tabindex="0">
+                    <span class="member-hint" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+                    <img src="7.jpg.jpeg" alt="Rachid Berazougui, lead vocals and lead guitar of Daraa Tribes" class="member-photo w-full h-96 object-cover grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold font-display mb-1 text-white">Rachid Berazougui</h4>
+                        <p class="text-accent text-xs tracking-widest">LEAD VOCALS / LEAD GUITAR</p>
+                        <div class="member-bio"><div><span class="member-bio-line"></span><p class="text-gray-200 text-[11px] md:text-xs leading-snug">A founding member from Tagounite, Rachid leads the songs with his voice and desert-blues guitar. He has also played for Playing For Change's Live Outside series.</p></div></div>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="album-card member-card group relative overflow-hidden rounded-xl opacity-0" tabindex="0">
+                    <span class="member-hint" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+                    <img src="DSC07039.jpg.jpeg" alt="Mustapha Aqermim, rhythm guitar of Daraa Tribes" class="member-photo w-full h-96 object-cover grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold font-display mb-1 text-white">Mustapha Aqermim</h4>
+                        <p class="text-accent text-xs tracking-widest">RHYTHM GUITAR / BACKING VOCALS</p>
+                        <div class="member-bio"><div><span class="member-bio-line"></span><p class="text-gray-200 text-[11px] md:text-xs leading-snug">A founding member, Mustapha holds the groove on rhythm guitar. Off stage he is often the band's voice with festivals and press abroad.</p></div></div>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="album-card member-card group relative overflow-hidden rounded-xl opacity-0" tabindex="0">
+                    <span class="member-hint" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+                    <img src="DSC07049.jpg.jpeg" alt="Abdelhafid Ami, percussion of Daraa Tribes" class="member-photo w-full h-96 object-cover grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold font-display mb-1 text-white">Abdelhafid Ami</h4>
+                        <p class="text-accent text-xs tracking-widest">PERCUSSION (CAJÓN/KRAKEBS) / BACKING VOCALS</p>
+                        <div class="member-bio"><div><span class="member-bio-line"></span><p class="text-gray-200 text-[11px] md:text-xs leading-snug">A founding member, Hafid brings the ritual rhythms of the Daraa Valley, like Lkaaba, into the band's electric sound on cajón and krakebs.</p></div></div>
+                    </div>
+                </div>
+
+                <!-- Member 4 -->
+                <div class="album-card member-card group relative overflow-hidden rounded-xl opacity-0" tabindex="0">
+                    <span class="member-hint" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+                    <img src="DSC07053.jpg.jpeg" alt="Abdelkebir Saadi, bass of Daraa Tribes" class="member-photo w-full h-96 object-cover grayscale group-hover:grayscale-0">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold font-display mb-1 text-white">Abdelkebir Saadi</h4>
+                        <p class="text-accent text-xs tracking-widest">BASS / BACKING VOCALS</p>
+                        <div class="member-bio"><div><span class="member-bio-line"></span><p class="text-gray-200 text-[11px] md:text-xs leading-snug">A founding member, Abdelkebir anchors the band on bass, linking the Regaga rhythms of the valley with the pulse of desert blues.</p></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="member-lightbox" class="fixed inset-0 z-[999] flex items-center justify-center bg-black/80 dark:bg-black/90 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300">
+        <div id="lightbox-card" class="relative bg-[#1a1614] rounded-2xl overflow-hidden shadow-[0_30px_80px_rgba(0,0,0,0.8)] max-w-4xl w-full mx-4 md:mx-6 scale-90 transition-transform duration-300 border border-black/10 dark:border-white/10">
+            <button id="lightbox-close" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-black/40 dark:bg-black/50 text-gray-900 dark:text-white flex items-center justify-center hover:bg-accent transition-colors text-lg">&times;</button>
+            <div id="lightbox-stage" class="relative w-full aspect-[16/10] max-h-[70vh] overflow-hidden bg-black">
+                <img id="lightbox-img" src="" alt="" class="w-full h-full object-contain">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#1a1614] via-transparent to-transparent pointer-events-none"></div>
+                <button id="lightbox-prev" class="lb-nav left-3" aria-label="Previous photo"><i class="fa-solid fa-chevron-left"></i></button>
+                <button id="lightbox-next" class="lb-nav right-3" aria-label="Next photo"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            <div id="lightbox-dots" class="flex justify-center gap-2 pt-4"></div>
+            <div class="px-8 pt-4 pb-8 text-center">
+                <div class="w-12 h-[2px] bg-accent mx-auto mb-4"></div>
+                <h3 id="lightbox-name" class="text-2xl font-display font-bold text-white mb-1"></h3>
+                <p id="lightbox-role" class="text-accent text-xs tracking-[0.3em] uppercase"></p>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <!-- Discography Section -->
+    <section id="discography" class="py-20 md:py-24 px-5 md:px-8 max-w-7xl mx-auto overflow-hidden">
+        
+        <div class="text-center mb-20 section-header opacity-0 translate-y-10">
+            <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">Releases</h2>
+            <h3 class="text-4xl md:text-6xl font-display font-bold text-gray-900 dark:text-white tracking-widest">DISCOGRAPHY</h3>
+            <div class="w-16 h-1 bg-gradient-to-r from-[#C17750] to-[#E6A15C] mx-auto mt-6"></div>
+        </div>
+
+        <!-- Releases: 2x2 cards, newest first. Sleeve on the left (the record slides out on hover), track list on the right. -->
+        <div class="release-cards">
+            <article class="release-card">
+                <div class="record">
+                    <div class="vinyl" aria-hidden="true"><div class="vinyl-disc"><div class="vinyl-label" style="background-image:url('cover-torat.jpg')"></div><div class="vinyl-hole"></div></div></div>
+                    <img src="cover-torat.jpg" srcset="cover-torat-sm.jpg 480w, cover-torat.jpg 880w" sizes="(min-width: 768px) 200px, 45vw" alt="Daraa Tribes - Torat Vol. 1 cover" class="record-sleeve" loading="lazy">
+                </div>
+                <div class="release-info">
+                    <h4 class="release-title">Torat Vol. 1</h4>
+                    <p class="release-meta">EP &middot; 2024</p>
+                    <ol class="tracklist">
+                        <li><span>Bshara</span><em>4:04</em></li>
+                        <li><span>Joura</span><em>3:19</em></li>
+                        <li><span>Lghram</span><em>4:05</em></li>
+                        <li><span>Nnabi</span><em>3:50</em></li>
+                        <li><span>Ragsa</span><em>3:13</em></li>
+                    </ol>
+                    <div class="album-links">
+                        <a href="https://open.spotify.com/album/1sx5yLuD498hka9G035nSt" target="_blank" rel="noopener" aria-label="Torat Vol. 1 on Spotify"><i class="fab fa-spotify"></i></a>
+                        <a href="https://music.apple.com/us/album/torat-vol-1-ep/1725049515" target="_blank" rel="noopener" aria-label="Torat Vol. 1 on Apple Music"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </article>
+            <article class="release-card">
+                <div class="record">
+                    <div class="vinyl" aria-hidden="true"><div class="vinyl-disc"><div class="vinyl-label" style="background-image:url('cover-zamane.jpg')"></div><div class="vinyl-hole"></div></div></div>
+                    <img src="cover-zamane.jpg" srcset="cover-zamane-sm.jpg 480w, cover-zamane.jpg 880w" sizes="(min-width: 768px) 200px, 45vw" alt="Daraa Tribes - Zamane cover" class="record-sleeve" loading="lazy">
+                </div>
+                <div class="release-info">
+                    <h4 class="release-title">Zamane</h4>
+                    <p class="release-meta">EP &middot; 2019</p>
+                    <ol class="tracklist">
+                        <li><span>Daraa Zamane</span><em>4:13</em></li>
+                        <li><span>Nilah</span><em>5:01</em></li>
+                        <li><span>Lakhlag</span><em>4:27</em></li>
+                    </ol>
+                    <div class="album-links">
+                        <a href="https://open.spotify.com/album/3ZT8e66QBdPwnHtVmtwH2M" target="_blank" rel="noopener" aria-label="Zamane on Spotify"><i class="fab fa-spotify"></i></a>
+                        <a href="https://music.apple.com/us/album/zamane-single/1611221154" target="_blank" rel="noopener" aria-label="Zamane on Apple Music"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </article>
+            <article class="release-card">
+                <div class="record">
+                    <div class="vinyl" aria-hidden="true"><div class="vinyl-disc"><div class="vinyl-label" style="background-image:url('cover-igharman.jpg')"></div><div class="vinyl-hole"></div></div></div>
+                    <img src="cover-igharman.jpg" srcset="cover-igharman-sm.jpg 480w, cover-igharman.jpg 880w" sizes="(min-width: 768px) 200px, 45vw" alt="Daraa Tribes - Igharman cover" class="record-sleeve" loading="lazy">
+                </div>
+                <div class="release-info">
+                    <h4 class="release-title">Igharman</h4>
+                    <p class="release-meta">Album &middot; 2018</p>
+                    <ol class="tracklist tracklist--two">
+                        <li><span>Yogi Biha</span><em>3:49</em></li>
+                        <li><span>Wisayat Nakhal</span><em>3:52</em></li>
+                        <li><span>Sebar</span><em>5:05</em></li>
+                        <li><span>Chofo Ya Nas</span><em>5:25</em></li>
+                        <li><span>Habib Allah</span><em>7:47</em></li>
+                        <li><span>Tighi</span><em>3:56</em></li>
+                        <li><span>Koumbani</span><em>4:05</em></li>
+                        <li><span>Huria</span><em>5:34</em></li>
+                        <li><span>Rohal</span><em>4:52</em></li>
+                        <li><span>Chegaga</span><em>3:35</em></li>
+                    </ol>
+                    <div class="album-links">
+                        <a href="https://music.apple.com/us/album/igharman/1612623233" target="_blank" rel="noopener" aria-label="Igharman on Apple Music"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </article>
+            <article class="release-card">
+                <div class="record">
+                    <div class="vinyl" aria-hidden="true"><div class="vinyl-disc"><div class="vinyl-label" style="background-image:url('cover-alwan.jpg')"></div><div class="vinyl-hole"></div></div></div>
+                    <img src="cover-alwan.jpg" srcset="cover-alwan-sm.jpg 480w, cover-alwan.jpg 880w" sizes="(min-width: 768px) 200px, 45vw" alt="Daraa Tribes - Alwan cover" class="record-sleeve" loading="lazy">
+                </div>
+                <div class="release-info">
+                    <h4 class="release-title">Alwan</h4>
+                    <p class="release-meta">EP &middot; 2017</p>
+                    <ol class="tracklist">
+                        <li><span>Raoud</span><em>4:17</em></li>
+                        <li><span>Lila</span><em>4:05</em></li>
+                    </ol>
+                    <div class="album-links">
+                        <a href="https://music.apple.com/us/album/alwan-single/1613568741" target="_blank" rel="noopener" aria-label="Alwan on Apple Music"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Tour & Artistic Biography Section -->
+    <section id="tour" class="py-24 px-5 md:px-8 bg-[#EAE6DF] dark:bg-[#141211] border-y border-black/5 dark:border-white/5 overflow-hidden">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-14 section-header opacity-0 translate-y-10">
+                <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">Live Performance History</h2>
+                <h3 class="text-4xl md:text-6xl font-display font-bold text-gray-900 dark:text-white tracking-widest">ARTISTIC BIOGRAPHY</h3>
+                <div class="w-16 h-1 bg-gradient-to-r from-[#C17750] to-[#E6A15C] mx-auto mt-6"></div>
+                <p class="tl-summary">84 shows<i>·</i>9 countries<i>·</i>since 2015</p>
+            </div>
+
+            <!-- Timeline: alternating years. Closed = highlights in date order; open = full year in date order -->
+            <div class="relative">
+                <div class="absolute left-[20px] md:left-1/2 top-0 bottom-0 w-[2px] bg-black/10 dark:bg-white/10 md:-translate-x-1/2"></div>
+                <div class="tl-progress absolute left-[20px] md:left-1/2 top-0 bottom-0 w-[2px] md:-translate-x-1/2" aria-hidden="true"></div>
+
+                <!-- 2026 -->
+                <div data-year="2026" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 md:pl-0 md:text-right md:pr-12 mb-6 md:mb-0">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2026</h4>
+                        <p class="year-meta">28 shows · UK, Germany, Morocco</p>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-12">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0724"><span class="tl-date">JUL 24<i>·</i>Germany</span><strong>WATER AND SOUND FESTIVAL</strong></li>
+                            <li data-k="0801"><span class="tl-date">AUG 01<i>·</i>UK</span><strong>WILDERNESS FESTIVAL</strong></li>
+                            <li data-k="0815"><span class="tl-date">AUG 15<i>·</i>UK</span><strong>BOOMTOWN FAIR</strong></li>
+                            <li data-k="0828"><span class="tl-date">AUG 28<i>·</i>UK</span><strong>SHAMBALA FESTIVAL</strong></li>
+                        </ul>
+                        <details class="hc-more tl-more"><summary><span class="tl-label tl-label--more"><b>+24</b> more shows</span><span class="tl-label tl-label--less">Show less</span><svg class="tl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                            <ul class="tl-list">
+                                <li data-k="0101"><span class="tl-date">JAN<i>·</i>Bristol, UK</span><strong>THE JAM JAR</strong></li>
+                                <li data-k="0102"><span class="tl-date">JAN<i>·</i>London, UK</span><strong>HOOTANANNY</strong></li>
+                                <li data-k="0103"><span class="tl-date">JAN<i>·</i>Manchester, UK</span><strong>BAND ON THE WALL</strong></li>
+                                <li data-k="0104"><span class="tl-date">JAN<i>·</i>St Just, UK</span><strong>TOWN HALL</strong></li>
+                                <li data-k="0105"><span class="tl-date">JAN<i>·</i>Oxford, UK</span><strong>OXFORD REAL FARMING CONFERENCE</strong></li>
+                                <li data-k="0106"><span class="tl-date">JAN<i>·</i>Brighton, UK</span><strong>ROSE HILL</strong></li>
+                                <li data-k="0709"><span class="tl-date">JUL 09<i>·</i>UK</span><strong>THE CON CLUB</strong></li>
+                                <li data-k="0710"><span class="tl-date">JUL 10<i>·</i>UK</span><strong>SEEKER FESTIVAL</strong></li>
+                                <li data-k="0711"><span class="tl-date">JUL 11<i>·</i>UK</span><strong>TROPICAL PRESSURE FESTIVAL</strong></li>
+                                <li data-k="0724"><span class="tl-date">JUL 24<i>·</i>Germany</span><strong>WATER AND SOUND FESTIVAL</strong></li>
+                                <li data-k="0726"><span class="tl-date">JUL 26<i>·</i>Rabat</span><strong>AGDAL SPRING FESTIVAL</strong></li>
+                                <li data-k="0730"><span class="tl-date">JUL 30<i>·</i>Norwich, UK</span><strong>NORWICH ARTS CENTRE</strong></li>
+                                <li data-k="0801"><span class="tl-date">AUG 01<i>·</i>UK</span><strong>WILDERNESS FESTIVAL</strong></li>
+                                <li data-k="0802"><span class="tl-date">AUG 02<i>·</i>UK</span><strong>BESTIVAL</strong></li>
+                                <li data-k="0808"><span class="tl-date">AUG 08<i>·</i>Falmouth, UK</span><strong>FALMOUTH CARNIVAL</strong></li>
+                                <li data-k="0809"><span class="tl-date">AUG 09<i>·</i>UK</span><strong>EAT FESTIVAL</strong></li>
+                                <li data-k="0813"><span class="tl-date">AUG 13<i>·</i>UK</span><strong>MEDICINE FESTIVAL</strong></li>
+                                <li data-k="0814"><span class="tl-date">AUG 14<i>·</i>UK</span><strong>THE MAGPIES FESTIVAL</strong></li>
+                                <li data-k="0815"><span class="tl-date">AUG 15<i>·</i>UK</span><strong>BOOMTOWN FAIR</strong></li>
+                                <li data-k="0816"><span class="tl-date">AUG 16<i>·</i>UK</span><strong>EAT FESTIVAL</strong></li>
+                                <li data-k="0822"><span class="tl-date">AUG 22<i>·</i>UK</span><strong>EAT FESTIVAL</strong></li>
+                                <li data-k="0823"><span class="tl-date">AUG 23<i>·</i>UK</span><strong>EAT FESTIVAL</strong></li>
+                                <li data-k="0825"><span class="tl-date">AUG 25<i>·</i>London, UK</span><strong>DALSTON CURVE GARDEN</strong></li>
+                                <li data-k="0827"><span class="tl-date">AUG 27<i>·</i>UK</span><strong>GREENBELT FESTIVAL</strong></li>
+                                <li data-k="0828"><span class="tl-date">AUG 28<i>·</i>UK</span><strong>SHAMBALA FESTIVAL</strong></li>
+                                <li data-k="0829"><span class="tl-date">AUG 29<i>·</i>UK</span><strong>VICTORIOUS FESTIVAL</strong></li>
+                                <li data-k="0830"><span class="tl-date">AUG 30<i>·</i>UK</span><strong>SMUGGLERS FESTIVAL</strong></li>
+                                <li data-k="0905"><span class="tl-date">SEP 05<i>·</i>Marrakech</span><strong>KABANA ROOFTOP</strong></li>
+                            </ul>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- 2025 -->
+                <div data-year="2025" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-0 md:pr-12 md:text-right order-2 md:order-1">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0704"><span class="tl-date">JUL 04<i>·</i>Casablanca</span><strong>JAZZABLANCA FESTIVAL</strong></li>
+                            <li data-k="0823"><span class="tl-date">AUG 23<i>·</i>UK</span><strong>SHAMBALA FESTIVAL</strong></li>
+                            <li data-k="0828"><span class="tl-date">AUG 28<i>·</i>UK</span><strong>END OF THE ROAD FESTIVAL</strong></li>
+                            <li data-k="1116"><span class="tl-date">NOV 16<i>·</i>M'Hamid El Ghizlane</span><strong>ZAMANE FESTIVAL</strong></li>
+                        </ul>
+                        <details class="hc-more tl-more"><summary><span class="tl-label tl-label--more"><b>+4</b> more shows</span><span class="tl-label tl-label--less">Show less</span><svg class="tl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                            <ul class="tl-list">
+                                <li data-k="0704"><span class="tl-date">JUL 04<i>·</i>Casablanca</span><strong>JAZZABLANCA FESTIVAL</strong></li>
+                                <li data-k="0709"><span class="tl-date">JUL 09<i>·</i>Casablanca</span><strong>AMERICAN ART CENTER</strong></li>
+                                <li data-k="0711"><span class="tl-date">JUL 11<i>·</i>Rabat</span><strong>CAFÉ LA SCÈNE</strong></li>
+                                <li data-k="0823"><span class="tl-date">AUG 23<i>·</i>UK</span><strong>SHAMBALA FESTIVAL</strong></li>
+                                <li data-k="0824"><span class="tl-date">AUG 24<i>·</i>UK</span><strong>INTO THE WILD FESTIVAL</strong></li>
+                                <li data-k="0828"><span class="tl-date">AUG 28<i>·</i>UK</span><strong>END OF THE ROAD FESTIVAL</strong></li>
+                                <li data-k="0829"><span class="tl-date">AUG 29<i>·</i>Falmouth, UK</span><strong>THE CORNISH BANK</strong></li>
+                                <li data-k="1116"><span class="tl-date">NOV 16<i>·</i>M'Hamid El Ghizlane</span><strong>ZAMANE FESTIVAL</strong></li>
+                            </ul>
+                        </details>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 md:pl-12 mb-6 md:mb-0 order-1 md:order-2">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2025</h4>
+                        <p class="year-meta">8 shows · Morocco, UK</p>
+                    </div>
+                </div>
+
+                <!-- 2024 -->
+                <div data-year="2024" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 md:pl-0 md:text-right md:pr-12 mb-6 md:mb-0">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2024</h4>
+                        <p class="year-meta">3 shows · Morocco</p>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-12">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0315"><span class="tl-date">MAR 15<i>·</i>M'Hamid El Ghizlane</span><strong>FESTIVAL INTERNATIONAL DES NOMADES</strong></li>
+                            <li data-k="1101"><span class="tl-date">NOV 01<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE FESTIVAL</strong></li>
+                            <li data-k="1202"><span class="tl-date">DEC 02<i>·</i>M'Hamid El Ghizlane</span><strong>ZAMANE FESTIVAL</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2023 -->
+                <div data-year="2023" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-0 md:pr-12 md:text-right order-2 md:order-1">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0315"><span class="tl-date">MAR 15<i>·</i>M'Hamid El Ghizlane</span><strong>FESTIVAL INTERNATIONAL DES NOMADES</strong></li>
+                            <li data-k="0727"><span class="tl-date">JUL 27<i>·</i>Sidi Ifni</span><strong>SIDI IFNI FESTIVAL</strong></li>
+                            <li data-k="1027"><span class="tl-date">OCT 27<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE INTERNATIONAL FESTIVAL</strong></li>
+                            <li data-k="1206"><span class="tl-date">DEC 06<i>·</i>M'Hamid El Ghizlane</span><strong>ZAMANE FESTIVAL</strong></li>
+                        </ul>
+                        <details class="hc-more tl-more"><summary><span class="tl-label tl-label--more"><b>+3</b> more shows</span><span class="tl-label tl-label--less">Show less</span><svg class="tl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                            <ul class="tl-list">
+                                <li data-k="0315"><span class="tl-date">MAR 15<i>·</i>M'Hamid El Ghizlane</span><strong>FESTIVAL INTERNATIONAL DES NOMADES</strong></li>
+                                <li data-k="0727"><span class="tl-date">JUL 27<i>·</i>Sidi Ifni</span><strong>SIDI IFNI FESTIVAL</strong></li>
+                                <li data-k="0729"><span class="tl-date">JUL 29<i>·</i>Taroudant</span><strong>AÏT IAZZA FESTIVAL</strong></li>
+                                <li data-k="1008"><span class="tl-date">OCT 08<i>·</i>Casablanca</span><strong>AMERICAN ART CENTER</strong></li>
+                                <li data-k="1027"><span class="tl-date">OCT 27<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE INTERNATIONAL FESTIVAL</strong></li>
+                                <li data-k="1206"><span class="tl-date">DEC 06<i>·</i>M'Hamid El Ghizlane</span><strong>ZAMANE FESTIVAL</strong></li>
+                                <li data-k="1218"><span class="tl-date">DEC 18<i>·</i>Taghazout</span><strong>TAGHAZOUT BAY</strong></li>
+                            </ul>
+                        </details>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 md:pl-12 mb-6 md:mb-0 order-1 md:order-2">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2023</h4>
+                        <p class="year-meta">7 shows · Morocco</p>
+                    </div>
+                </div>
+
+                <!-- 2022 -->
+                <div data-year="2022" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 md:pl-0 md:text-right md:pr-12 mb-6 md:mb-0">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2022</h4>
+                        <p class="year-meta">1 show · Slovenia</p>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-12">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0610"><span class="tl-date">JUN 10<i>·</i>Slovenia</span><strong>AFRIŠKA VASFEST</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2019 -->
+                <div data-year="2019" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-0 md:pr-12 md:text-right order-2 md:order-1">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0707"><span class="tl-date">JUL 07<i>·</i>Hertme, Netherlands</span><strong>AFRIKA FESTIVAL HERTME</strong></li>
+                            <li data-k="0714"><span class="tl-date">JUL 14<i>·</i>Liverpool, UK</span><strong>LIVERPOOL ARAB ARTS FESTIVAL</strong></li>
+                            <li data-k="0716"><span class="tl-date">JUL 16–18<i>·</i>Lozère, France</span><strong>&quot;LES HEBDOS DE L'ÉTÉ&quot; FESTIVAL</strong></li>
+                            <li data-k="0721"><span class="tl-date">JUL 21<i>·</i>Perpignan, France</span><strong>SIROCCO FESTIVAL</strong></li>
+                        </ul>
+                        <details class="hc-more tl-more"><summary><span class="tl-label tl-label--more"><b>+6</b> more shows</span><span class="tl-label tl-label--less">Show less</span><svg class="tl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                            <ul class="tl-list">
+                                <li data-k="0300"><span class="tl-date">MAR – APR<i>·</i>Casablanca, Rabat, Marrakech</span><strong>MOROCCO TOUR</strong></li>
+                                <li data-k="0707"><span class="tl-date">JUL 07<i>·</i>Hertme, Netherlands</span><strong>AFRIKA FESTIVAL HERTME</strong></li>
+                                <li data-k="0714"><span class="tl-date">JUL 14<i>·</i>Liverpool, UK</span><strong>LIVERPOOL ARAB ARTS FESTIVAL</strong></li>
+                                <li data-k="0716"><span class="tl-date">JUL 16–18<i>·</i>Lozère, France</span><strong>&quot;LES HEBDOS DE L'ÉTÉ&quot; FESTIVAL</strong></li>
+                                <li data-k="0720"><span class="tl-date">JUL 20<i>·</i>Olargues, France</span><strong>GUINGUETTE LA BELLE VERTE</strong></li>
+                                <li data-k="0721"><span class="tl-date">JUL 21<i>·</i>Perpignan, France</span><strong>SIROCCO FESTIVAL</strong></li>
+                                <li data-k="0722"><span class="tl-date">JUL 22<i>·</i>Octon, France</span><strong>CAFÉ DE LA PLACE</strong></li>
+                                <li data-k="0726"><span class="tl-date">JUL 26<i>·</i>France</span><strong>CINEMA CONCERT</strong></li>
+                                <li data-k="0727"><span class="tl-date">JUL 27<i>·</i>Mons-la-Trivalle, France</span><strong>LA GUINGUETTE DU MILIEU</strong></li>
+                                <li data-k="0729"><span class="tl-date">JUL 29<i>·</i>Riols, France</span><strong>NIGHT MARKET OF RIOLS</strong></li>
+                            </ul>
+                        </details>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 md:pl-12 mb-6 md:mb-0 order-1 md:order-2">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2019</h4>
+                        <p class="year-meta">10 shows · Morocco, Netherlands, UK, France</p>
+                    </div>
+                </div>
+
+                <!-- 2018 -->
+                <div data-year="2018" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 md:pl-0 md:text-right md:pr-12 mb-6 md:mb-0">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2018</h4>
+                        <p class="year-meta">9 shows · Morocco, Russia, Canada</p>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-12">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0400"><span class="tl-date">APR<i>·</i>Casablanca</span><strong>JAZZABLANCA FESTIVAL</strong></li>
+                            <li data-k="0700"><span class="tl-date">JUL<i>·</i>Yekaterinburg, Russia</span><strong>USADBA JAZZ FESTIVAL</strong></li>
+                            <li data-k="0801"><span class="tl-date">AUG<i>·</i>Sherbrooke, Canada</span><strong>SHERBROOKE FESTIVAL</strong></li>
+                            <li data-k="0804"><span class="tl-date">AUG<i>·</i>Toronto, Canada</span><strong>SMALL WORLD FESTIVAL</strong></li>
+                        </ul>
+                        <details class="hc-more tl-more"><summary><span class="tl-label tl-label--more"><b>+5</b> more shows</span><span class="tl-label tl-label--less">Show less</span><svg class="tl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                            <ul class="tl-list">
+                                <li data-k="0100"><span class="tl-date">JAN<i>·</i>Agadir</span><strong>TALGUITART FESTIVAL</strong></li>
+                                <li data-k="0400"><span class="tl-date">APR<i>·</i>Casablanca</span><strong>JAZZABLANCA FESTIVAL</strong></li>
+                                <li data-k="0700"><span class="tl-date">JUL<i>·</i>Yekaterinburg, Russia</span><strong>USADBA JAZZ FESTIVAL</strong></li>
+                                <li data-k="0801"><span class="tl-date">AUG<i>·</i>Sherbrooke, Canada</span><strong>SHERBROOKE FESTIVAL</strong></li>
+                                <li data-k="0802"><span class="tl-date">AUG<i>·</i>Sherbrooke, Canada</span><strong>ARTISTIC RESIDENCY IN SHERBROOKE</strong></li>
+                                <li data-k="0803"><span class="tl-date">AUG<i>·</i>Montreal, Canada</span><strong>CLUB BALATTOU</strong></li>
+                                <li data-k="0804"><span class="tl-date">AUG<i>·</i>Toronto, Canada</span><strong>SMALL WORLD FESTIVAL</strong></li>
+                                <li data-k="1000"><span class="tl-date">OCT<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE FESTIVAL</strong></li>
+                                <li data-k="1100"><span class="tl-date">NOV<i>·</i>Rabat</span><strong>VISA FOR MUSIC &quot;LIVE SESSIONS&quot;</strong></li>
+                            </ul>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- 2017 -->
+                <div data-year="2017" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-0 md:pr-12 md:text-right order-2 md:order-1">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0202"><span class="tl-date">FEB<i>·</i>Ségou, Mali</span><strong>FESTIVAL OF SÉGOU</strong></li>
+                            <li data-k="0400"><span class="tl-date">APR<i>·</i>Merzouga</span><strong>MERZOUGA INTERNATIONAL FESTIVAL</strong></li>
+                            <li data-k="1000"><span class="tl-date">OCT<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE FESTIVAL</strong></li>
+                            <li data-k="1100"><span class="tl-date">NOV<i>·</i>Rabat</span><strong>VISA FOR MUSIC</strong> <em class="hc-badge">Laureate</em></li>
+                        </ul>
+                        <details class="hc-more tl-more"><summary><span class="tl-label tl-label--more"><b>+6</b> more shows</span><span class="tl-label tl-label--less">Show less</span><svg class="tl-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+                            <ul class="tl-list">
+                                <li data-k="0201"><span class="tl-date">FEB<i>·</i>Cultural exchange, Mali</span><strong>CARAVAN FOR PEACE</strong></li>
+                                <li data-k="0202"><span class="tl-date">FEB<i>·</i>Ségou, Mali</span><strong>FESTIVAL OF SÉGOU</strong></li>
+                                <li data-k="0203"><span class="tl-date">FEB<i>·</i>Sikasso, Mali</span><strong>SIKASSO FESTIVAL</strong></li>
+                                <li data-k="0204"><span class="tl-date">FEB<i>·</i>Bamako, Mali</span><strong>DESERT FESTIVAL IN BAMAKO</strong></li>
+                                <li data-k="0400"><span class="tl-date">APR<i>·</i>Merzouga</span><strong>MERZOUGA INTERNATIONAL FESTIVAL</strong></li>
+                                <li data-k="0701"><span class="tl-date">JUL<i>·</i>El Jadida</span><strong>JAWHARA TALENTS FESTIVAL</strong></li>
+                                <li data-k="0702"><span class="tl-date">JUL<i>·</i>Tafraout</span><strong>TAFRAOUT FESTIVAL</strong></li>
+                                <li data-k="0900"><span class="tl-date">SEP<i>·</i>M'Hamid El Ghizlane</span><strong>PLAYING FOR CHANGE DAY 2017</strong></li>
+                                <li data-k="1000"><span class="tl-date">OCT<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE FESTIVAL</strong></li>
+                                <li data-k="1100"><span class="tl-date">NOV<i>·</i>Rabat</span><strong>VISA FOR MUSIC</strong> <em class="hc-badge">Laureate</em></li>
+                            </ul>
+                        </details>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 md:pl-12 mb-6 md:mb-0 order-1 md:order-2">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2017</h4>
+                        <p class="year-meta">10 shows · Morocco, Mali</p>
+                    </div>
+                </div>
+
+                <!-- 2016 -->
+                <div data-year="2016" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 md:pl-0 md:text-right md:pr-12 mb-6 md:mb-0">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2016</h4>
+                        <p class="year-meta">4 shows · Morocco</p>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-12">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0300"><span class="tl-date">MAR<i>·</i>M'Hamid El Ghizlane</span><strong>FESTIVAL INTERNATIONAL DES NOMADES</strong></li>
+                            <li data-k="0400"><span class="tl-date">APR<i>·</i>M'Hamid El Ghizlane</span><strong>CONCERT FOR EARTH DAY</strong></li>
+                            <li data-k="0500"><span class="tl-date">MAY<i>·</i>Ouarzazate</span><strong>FESTIVAL OF HANDICRAFTS</strong></li>
+                            <li data-k="1000"><span class="tl-date">OCT<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE FESTIVAL</strong></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 2015 -->
+                <div data-year="2015" class="timeline-item opacity-0 translate-y-10 relative flex flex-col md:flex-row justify-between items-center mb-12 md:mb-16 group">
+                    <div class="md:w-5/12 w-full pl-12 text-sm text-gray-700 dark:text-gray-300 font-serif leading-relaxed md:pl-0 md:pr-12 md:text-right order-2 md:order-1">
+                        <ul class="tl-list tl-highlights">
+                            <li data-k="0100"><span class="tl-date">JAN<i>·</i>M'Hamid El Ghizlane</span><strong>TARAGALTE FESTIVAL</strong></li>
+                            <li data-k="0300"><span class="tl-date">MAR<i>·</i>M'Hamid El Ghizlane</span><strong>FESTIVAL INTERNATIONAL DES NOMADES</strong></li>
+                            <li data-k="0400"><span class="tl-date">APR<i>·</i>Zagora</span><strong>DAR THAQAFA FESTIVAL</strong></li>
+                            <li data-k="0900"><span class="tl-date">SEP<i>·</i>M'Hamid El Ghizlane</span><strong>PLAYING FOR CHANGE DAY</strong></li>
+                        </ul>
+                    </div>
+                    <div class="tl-dot absolute left-[13px] md:left-1/2 w-4 h-4 bg-[#EAE6DF] dark:bg-[#141211] border-4 border-desert-500 rounded-full md:-translate-x-1/2 z-10 transition-transform duration-300 group-hover:scale-150 group-hover:bg-desert-500"></div>
+                    <div class="md:w-5/12 w-full pl-12 md:pl-12 mb-6 md:mb-0 order-1 md:order-2">
+                        <h4 class="text-5xl md:text-7xl font-display font-black text-transparent bg-clip-text bg-gradient-to-br from-desert-500 to-accent drop-shadow-md">2015</h4>
+                        <p class="year-meta">4 shows · Morocco</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Live through the years gallery -->
+            <div class="tour-gallery-wrap">
+                <div class="text-center mb-10">
+                    <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">On the road</h2>
+                    <h3 class="text-3xl md:text-5xl font-display font-bold text-gray-900 dark:text-white tracking-widest">LIVE THROUGH THE YEARS</h3>
+                    <p class="mt-3 text-sm text-gray-600 dark:text-gray-400">From the Daraa Valley to stages across Europe and North America</p>
+                </div>
+                <div class="tour-gallery">
+                    <button type="button" class="gallery-item gallery-feature" data-img="gallery/road-01.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes on a festival main stage in front of a big crowd">
+                        <img src="gallery/thumbs/road-01.jpg" srcset="gallery/thumbs/road-01.jpg 720w, gallery/road-01.jpg 1600w" sizes="(min-width: 768px) 50vw, 100vw" alt="Daraa Tribes on a festival main stage in front of a big crowd" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/germany-01.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes with Lala Tamar on stage at Water and Sound festival, Germany">
+                        <img src="gallery/thumbs/germany-01.jpg" srcset="gallery/thumbs/germany-01.jpg 720w, gallery/germany-01.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes with Lala Tamar on stage at Water and Sound festival, Germany" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/canada-street.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes in the streets of Montréal, Canada">
+                        <img src="gallery/thumbs/canada-street.jpg" srcset="gallery/thumbs/canada-street.jpg 720w, gallery/canada-street.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes in the streets of Montréal, Canada" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/road-02.jpg" data-name="" data-role="" aria-label="Open photo: Rachid Berazougui playing guitar under red stage lights">
+                        <img src="gallery/thumbs/road-02.jpg" srcset="gallery/thumbs/road-02.jpg 720w, gallery/road-02.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Rachid Berazougui playing guitar under red stage lights" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/hertme-stage.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes at Afrika Festival Hertme, Netherlands">
+                        <img src="gallery/thumbs/hertme-stage.jpg" srcset="gallery/thumbs/hertme-stage.jpg 720w, gallery/hertme-stage.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes at Afrika Festival Hertme, Netherlands" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/road-08.jpg" data-name="" data-role="" aria-label="Open photo: Close-up portrait of a Daraa Tribes musician in red stage light">
+                        <img src="gallery/thumbs/road-08.jpg" srcset="gallery/thumbs/road-08.jpg 720w, gallery/road-08.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Close-up portrait of a Daraa Tribes musician in red stage light" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/road-05.jpg" data-name="" data-role="" aria-label="Open photo: A child on his father's shoulders in the festival crowd">
+                        <img src="gallery/thumbs/road-05.jpg" srcset="gallery/thumbs/road-05.jpg 720w, gallery/road-05.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="A child on his father's shoulders in the festival crowd" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/hertme-crowd.jpg" data-name="" data-role="" aria-label="Open photo: The crowd at Afrika Festival Hertme, Netherlands">
+                        <img src="gallery/thumbs/hertme-crowd.jpg" srcset="gallery/thumbs/hertme-crowd.jpg 720w, gallery/hertme-crowd.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="The crowd at Afrika Festival Hertme, Netherlands" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/road-07.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes full band on stage, black and white">
+                        <img src="gallery/thumbs/road-07.jpg" srcset="gallery/thumbs/road-07.jpg 720w, gallery/road-07.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes full band on stage, black and white" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/road-11.jpg" data-name="" data-role="" aria-label="Open photo: A fan clapping in the crowd, black and white">
+                        <img src="gallery/thumbs/road-11.jpg" srcset="gallery/thumbs/road-11.jpg 720w, gallery/road-11.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="A fan clapping in the crowd, black and white" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/canada-park.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes in a park in Montréal, Canada">
+                        <img src="gallery/thumbs/canada-park.jpg" srcset="gallery/thumbs/canada-park.jpg 720w, gallery/canada-park.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes in a park in Montréal, Canada" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/road-04.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes guitarist on stage in front of a sun backdrop">
+                        <img src="gallery/thumbs/road-04.jpg" srcset="gallery/thumbs/road-04.jpg 720w, gallery/road-04.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes guitarist on stage in front of a sun backdrop" loading="lazy">
+                    </button>
+                    <button type="button" class="gallery-item" data-img="gallery/live-trio.jpg" data-name="" data-role="" aria-label="Open photo: Daraa Tribes playing krakebs and singing live">
+                        <img src="gallery/thumbs/live-trio.jpg" srcset="gallery/thumbs/live-trio.jpg 720w, gallery/live-trio.jpg 1600w" sizes="(min-width: 768px) 25vw, 50vw" alt="Daraa Tribes playing krakebs and singing live" loading="lazy">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press: As featured in -->
+    <section id="press" class="py-20 md:py-28 px-5 md:px-8 bg-[#F5F2EB] dark:bg-desert-900 overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+        <div class="text-center">
+            <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">As featured in</h2>
+            <h3 class="text-4xl md:text-6xl font-display font-bold text-gray-900 dark:text-white tracking-widest mb-12">IN THE PRESS</h3>
+            <div class="media-strip">
+                <a class="media-tile" href="https://www.youtube.com/watch?v=TTqzfBgzdw4" target="_blank" rel="noopener" title="Watch the 2M report"><div class="media-logo"><img src="media/2m-mono.svg" alt="2M"></div><p>2M <span>Morocco</span></p></a>
+                <div class="media-tile"><div class="media-logo"><img src="media/rfi.svg" alt="RFI"></div><p>RFI <span>France</span></p></div>
+                <a class="media-tile" href="https://www.bbc.co.uk/programmes/m002rhmw" target="_blank" rel="noopener" title="Music Planet: Live Saharan blues with Daraa Tribes (21 Feb 2026)"><div class="media-logo"><img src="media/bbc-radio-3.svg" alt="BBC Radio 3"></div><p>BBC Radio 3 <span>UK</span></p></a>
+                <a class="media-tile" href="https://arabnews.com/node/1720261/lifestyle" target="_blank" rel="noopener" title="Read the Arab News feature"><div class="media-logo"><img src="media/arab-news.svg" alt="Arab News"></div><p>Arab News <span>Saudi Arabia</span></p></a>
+                <a class="media-tile" href="https://songlines.co.uk/features/festival-report-morocco-s-zamane-festival" target="_blank" rel="noopener" title="Read the Songlines festival report"><div class="media-logo"><img src="media/songlines.svg" alt="Songlines"></div><p>Songlines <span>UK</span></p></a>
+                <div class="media-tile"><div class="media-logo"><img src="media/voa.svg" alt="Voice of America"></div><p>Voice of America <span>USA</span></p></div>
+                <div class="media-tile"><div class="media-logo"><img src="media/al-arabiya.svg" alt="Al Arabiya"></div><p>Al Arabiya <span>UAE</span></p></div>
+            </div>
+
+            <!-- Press quotes: copied word for word from the linked articles -->
+            <div class="press-quotes">
+                <figure class="press-quote">
+                    <blockquote>The Moroccan band’s unique blend of tribal music is winning fans around the world.</blockquote>
+                    <figcaption><a href="https://www.arabnews.com/node/1720261/lifestyle" target="_blank" rel="noopener">Arab News</a><span>August 2020</span></figcaption>
+                </figure>
+                <figure class="press-quote">
+                    <blockquote>Very exciting and uplifting… inspired everyone to clap, yell and dance.</blockquote>
+                    <figcaption><a href="https://afropop.org/articles/field-report-visa-for-music-2017" target="_blank" rel="noopener">Afropop Worldwide</a><span>Visa For Music, December 2017</span></figcaption>
+                </figure>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Booking banner: the band's view of a festival crowd, with a call to book -->
+    <div class="booking-banner relative w-full h-[22rem] md:h-[26rem] overflow-hidden">
+        <img src="booking-banner.jpg" alt="View from the stage: a Daraa Tribes guitarist facing a big festival crowd in the UK" loading="lazy" class="w-full h-full object-cover" style="object-position:50% 40%">
+        <div class="absolute inset-0 bg-black/45"></div>
+        <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-[#EAE6DF] dark:to-[#141211]"></div>
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="text-center px-5">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-display font-black tracking-[0.08em] text-white leading-tight drop-shadow-[0_2px_20px_rgba(0,0,0,0.6)]">
+                    BRING THE DESERT<br>TO YOUR <span class="text-transparent bg-clip-text bg-gradient-to-r from-desert-500 to-accent">STAGE</span>
+                </h2>
+                <p class="text-xs md:text-sm tracking-[0.35em] text-white/85 mt-4 uppercase">Festivals &middot; Concerts &middot; Private events</p>
+                <a href="#booking-form" class="booking-banner__btn">Book Daraa Tribes <i class="fa-solid fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact & Booking: team + quick links on the left, booking form on the right -->
+    <section id="booking" class="py-20 md:py-24 px-5 md:px-8 bg-[#EAE6DF] dark:bg-[#141211] overflow-hidden">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-accent text-sm tracking-[0.3em] font-bold mb-4 uppercase">Get in touch</h2>
+                <h3 class="text-4xl md:text-6xl font-display font-bold text-gray-900 dark:text-white tracking-widest">CONTACT &amp; BOOKING</h3>
+                <div class="w-16 h-1 bg-gradient-to-r from-[#C17750] to-[#E6A15C] mx-auto mt-6"></div>
+                <p class="text-gray-600 dark:text-gray-400 mt-6 max-w-xl mx-auto leading-relaxed">
+                    For festivals, concerts, press and collaborations, send us a booking request or contact the team directly.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 md:gap-10 items-stretch">
+                <!-- Left card: same frame as the form, so both columns line up -->
+                <div class="contact-panel">
+                    <div class="booking-form__head">
+                        <p class="booking-form__title">The team</p>
+                        <p class="booking-form__note"><i class="fa-solid fa-user-group"></i> Direct contacts</p>
+                    </div>
+                    <div class="footer-email">
+                        <span class="footer-action__icon"><i class="fa-solid fa-envelope"></i></span>
+                        <a href="mailto:daraa.tribes@gmail.com" class="footer-email__link">daraa.tribes@gmail.com</a>
+                        <button type="button" class="footer-email__copy" data-copy="daraa.tribes@gmail.com" aria-label="Copy email address"><i class="fa-regular fa-copy"></i><span>Copy</span></button>
+                    </div>
+
+                    <!-- The team, as a directory by territory: region on the left, people on the right -->
+                    <div class="team-dir">
+                        <div class="td-group">
+                            <p class="td-region">Morocco &amp;<br>worldwide</p>
+                            <div>
+                                <div class="td-person">
+                                    <p class="td-name">Mohamed Oumouloud<span>Booking manager</span></p>
+                                    <p class="td-links"><a href="tel:+212635244162"><i class="fa-solid fa-phone"></i>+212 635 244 162</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="td-group">
+                            <p class="td-region">Europe</p>
+                            <div>
+                                <div class="td-person">
+                                    <p class="td-name">Marisa Segala<span>Crossover Frequencies</span></p>
+                                    <p class="td-links"><a href="mailto:m@crossoverfrequencies.com"><i class="fa-solid fa-envelope"></i>m@crossoverfrequencies.com</a><a href="tel:+4525618282"><i class="fa-solid fa-phone"></i>+45 25 61 82 82</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="td-group">
+                            <p class="td-region">United Kingdom</p>
+                            <div>
+                                <div class="td-person">
+                                    <p class="td-name">Stewart Hughes<span>Smugglers Agency</span></p>
+                                    <p class="td-links"><a href="mailto:stewart@smugglersagency.com"><i class="fa-solid fa-envelope"></i>stewart@smugglersagency.com</a><a href="tel:+447821943865"><i class="fa-solid fa-phone"></i>+44 7821 943865</a></p>
+                                </div>
+                                <div class="td-person">
+                                    <p class="td-name">Will Greenham<span>Smugglers Agency</span></p>
+                                    <p class="td-links"><a href="mailto:will@smugglersagency.com"><i class="fa-solid fa-envelope"></i>will@smugglersagency.com</a><a href="tel:+447500114442"><i class="fa-solid fa-phone"></i>+44 7500 114442</a></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="td-group">
+                            <p class="td-region">Management</p>
+                            <div>
+                                <div class="td-person">
+                                    <p class="td-name">Thomas Duncan<span>Manager</span></p>
+                                    <p class="td-links"><a href="tel:+212613326434"><i class="fa-solid fa-phone"></i>+212 613 326 434</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Quick contact: WhatsApp + press kit -->
+                    <div class="footer-actions footer-actions--row">
+                        <a class="footer-action" href="https://wa.me/212635244162?text=Hello%2C%20I%27d%20like%20to%20book%20Daraa%20Tribes." target="_blank" rel="noopener">
+                            <span class="footer-action__icon"><i class="fa-brands fa-whatsapp"></i></span>
+                            <span class="footer-action__text"><strong>WhatsApp</strong><span>Fast reply</span></span>
+                        </a>
+                        <a class="footer-action" id="press-kit-link" href="press/daraa-tribes-press-kit.pdf" download>
+                            <span class="footer-action__icon"><i class="fa-solid fa-file-arrow-down"></i></span>
+                            <span class="footer-action__text"><strong>Press kit</strong><span>PDF, 5 MB</span></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Booking request form: sent to daraa.tribes@gmail.com through Web3Forms -->
+                <form id="booking-form" class="booking-form" novalidate>
+                    <div class="booking-form__head">
+                        <p class="booking-form__title">Booking request</p>
+                        <p class="booking-form__note"><i class="fa-regular fa-clock"></i> Reply within 48h</p>
+                    </div>
+                    <!-- Web3Forms public access key (form "Daraa Tribes Booking", account daraa.tribes@gmail.com) -->
+                    <input type="hidden" name="access_key" value="b6a50c79-b560-4da9-a7ba-7b83fe05235d">
+                    <input type="hidden" name="from_name" value="Daraa Tribes website">
+                    <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+                    <div class="booking-form__grid">
+                        <label class="bf-field"><span>Name *</span><input type="text" name="name" required autocomplete="name"></label>
+                        <label class="bf-field"><span>Email *</span><input type="email" name="email" required autocomplete="email"></label>
+                        <label class="bf-field"><span>Organisation / Festival</span><input type="text" name="organisation" autocomplete="organization"></label>
+                        <label class="bf-field"><span>City &amp; country</span><input type="text" name="location"></label>
+                        <label class="bf-field"><span>Event date</span><input type="date" name="event_date"></label>
+                        <label class="bf-field"><span>Type *</span>
+                            <select name="type" required>
+                                <option value="" disabled selected>Choose…</option>
+                                <option>Festival</option>
+                                <option>Concert / Venue</option>
+                                <option>Private event</option>
+                                <option>Press / Interview</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+                        <label class="bf-field bf-field--wide"><span>Message *</span><textarea name="message" rows="4" required placeholder="Budget, audience size, set length, anything useful…"></textarea></label>
+                    </div>
+                    <button type="submit" class="booking-form__submit"><span>Send booking request</span><i class="fa-solid fa-paper-plane"></i></button>
+                    <p class="booking-form__status" role="status" aria-live="polite"></p>
+                    <p class="booking-form__privacy"><i class="fa-solid fa-lock"></i> We only use your details to reply to your request. We never share them.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="overflow-hidden bg-[#EAE6DF] dark:bg-[#141211] px-5 md:px-8 pb-10">
+        <div class="max-w-6xl mx-auto border-t border-black/10 dark:border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-5 text-gray-600 dark:text-gray-500 text-xs tracking-widest">
+            <p>&copy; 2026 Daraa Tribes. All rights reserved.</p>
+            <div class="footer-socials">
+                <a href="https://open.spotify.com/artist/1hEXYUp6EfNSPICIwe4xZg" target="_blank" rel="noopener" aria-label="Spotify"><i class="fab fa-spotify"></i></a>
+                <a href="https://music.apple.com/artist/daraa-tribes/1232213266" target="_blank" rel="noopener" aria-label="Apple Music"><i class="fab fa-apple"></i></a>
+                <a href="https://www.youtube.com/@daraatribes?sub_confirmation=1" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                <a href="https://www.instagram.com/daraatribes/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/daraa.tribes/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <p>From the Oasis of Tagounite to the World</p>
+        </div>
+    </footer>
+
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Main JS -->
+    <script src="main.js"></script>
+    <script src="i18n.js"></script>
+
+    <!-- YouTube Iframe API for Audio Player -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+
+    <!-- Upcoming shows: past dates leave the list and are added to the History timeline;
+         a fallback line shows when none are left -->
+    <script>
+        (function() {
+            // ?today=YYYY-MM-DD lets you preview how the page will look on a later date
+            const forced = (location.search.match(/[?&]today=(\d{4}-\d{2}-\d{2})/) || [])[1];
+            const today = forced ? new Date(forced + 'T00:00:00') : new Date(); today.setHours(0, 0, 0, 0);
+            const shows = document.querySelectorAll('.show-list .show');
+            const MONTHS = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+            const KNOWN = ['morocco','mali','russia','canada','netherlands','uk','united kingdom','france','slovenia','germany'];
+            let left = 0, moved = 0;
+
+            function bump(el, re) { // add 1 to the first number in a text node
+                if (el) el.innerHTML = el.innerHTML.replace(re, function(m, n) { return m.replace(n, String(+n + 1)); });
+            }
+            function insertSorted(ul, li) {
+                const k = +li.dataset.k;
+                const after = [...ul.children].find(function(x) { return +x.dataset.k > k; });
+                ul.insertBefore(li, after || null);
+            }
+            function toHistory(s) {
+                const timeline = document.querySelector('#tour .timeline-item') && document.querySelector('#tour .timeline-item').parentElement;
+                if (!timeline) return;
+                const year = s.dataset.end.slice(0, 4);
+                const mon = +s.dataset.end.slice(5, 7);
+                const day = s.querySelector('.show-day').textContent.trim();
+                const name = s.querySelector('.show-name').textContent.trim().toUpperCase();
+                const parts = s.querySelector('.show-place').textContent.split('·').map(function(x) { return x.trim(); });
+                const country = parts.length > 1 ? parts[parts.length - 1] : '';
+                const place = country.toLowerCase() === 'morocco' ? parts.slice(0, -1).join(', ') : parts.join(', ');
+                const li = document.createElement('li');
+                li.dataset.k = String(mon * 100 + parseInt(day, 10)).padStart(4, '0');
+                li.innerHTML = '<span class="tl-date">' + MONTHS[mon - 1] + ' ' + day + '<i>·</i></span><strong></strong>';
+                li.querySelector('.tl-date').append(place);
+                li.querySelector('strong').textContent = name;
+
+                let item = timeline.querySelector('.timeline-item[data-year="' + year + '"]');
+                if (!item) {
+                    // New year: copy the layout of a "year on the right" row and put it on top
+                    const rows = timeline.querySelectorAll('.timeline-item');
+                    const tpl = rows[1] || rows[0];
+                    item = tpl.cloneNode(true);
+                    item.dataset.year = year;
+                    item.classList.remove('opacity-0', 'translate-y-10', 'is-active');
+                    item.removeAttribute('style'); // drop the copied animation state
+                    item.querySelector('h4').textContent = year;
+                    item.querySelector('.year-meta').textContent = '0 shows · ' + (country || 'Morocco');
+                    const more = item.querySelector('.tl-more'); if (more) more.remove();
+                    item.querySelector('.tl-highlights').innerHTML = '';
+                    const first = timeline.querySelector('.timeline-item');
+                    timeline.insertBefore(item, first);
+                }
+                const full = item.querySelector('.tl-more > .tl-list');
+                if (full) {
+                    insertSorted(full, li);
+                    bump(item.querySelector('.tl-label--more b'), /\+(\d+)/);
+                } else {
+                    insertSorted(item.querySelector('.tl-highlights'), li);
+                }
+                const meta = item.querySelector('.year-meta');
+                bump(meta, /^(\d+)/);
+                meta.textContent = meta.textContent.replace(/^1 shows/, '1 show').replace(/^(\d+) show /, '$1 shows ').replace(/^1 shows/, '1 show');
+                if (country && !new RegExp('\\b' + country + '\\b', 'i').test(meta.textContent) && country.toLowerCase() !== 'morocco') meta.textContent += ', ' + country;
+                const sum = document.querySelector('.tl-summary');
+                bump(sum, /^(\d+)/);
+                if (country && KNOWN.indexOf(country.toLowerCase()) < 0) { KNOWN.push(country.toLowerCase()); bump(sum, /(\d+)(?= countries)/i); }
+                moved++;
+            }
+
+            shows.forEach(function(s) {
+                const end = new Date(s.dataset.end + 'T23:59:59');
+                if (end < today) { toHistory(s); s.remove(); } else left++;
+            });
+            if (moved && window.ScrollTrigger) ScrollTrigger.refresh();
+            if (!left) document.querySelector('.upcoming').classList.add('is-empty');
+            const next = document.querySelector('.show-list .show');
+            if (next) {
+                next.classList.add('is-next');
+                const badge = document.createElement('span');
+                badge.className = 'show-badge';
+                badge.textContent = 'Next show';
+                next.querySelector('.show-info').prepend(badge);
+            }
+        })();
+    </script>
+
+    <!-- Booking form: send through Web3Forms; without a key yet, open a pre-filled email instead -->
+    <script>
+        (function() {
+            const form = document.getElementById('booking-form');
+            if (!form) return;
+            const status = form.querySelector('.booking-form__status');
+            const btn = form.querySelector('.booking-form__submit');
+            function say(msg, kind) { status.textContent = msg; status.dataset.kind = kind || ''; }
+            form.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                if (!form.checkValidity()) { form.reportValidity(); return; }
+                const d = Object.fromEntries(new FormData(form).entries());
+                if (d.botcheck) return;
+                const subject = 'Booking request – ' + (d.organisation || d.name) + (d.event_date ? ' (' + d.event_date + ')' : '');
+                const body = ['Name: ' + d.name, 'Email: ' + d.email, 'Organisation: ' + (d.organisation || '-'),
+                    'Location: ' + (d.location || '-'), 'Event date: ' + (d.event_date || '-'), 'Type: ' + d.type, '', d.message].join('\n');
+                if (!d.access_key || d.access_key.indexOf('YOUR_') === 0) {
+                    window.location.href = 'mailto:daraa.tribes@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+                    return;
+                }
+                btn.disabled = true; say(T('Sending…'));
+                try {
+                    const r = await fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                        body: JSON.stringify(Object.assign({}, d, { subject: subject, replyto: d.email }))
+                    });
+                    const res = await r.json();
+                    if (res.success) { form.reset(); say(T('Thank you! Your request has been sent. We will get back to you soon.'), 'ok'); }
+                    else { say(T('Something went wrong. Please email us at daraa.tribes@gmail.com'), 'error'); }
+                } catch (err) {
+                    say(T('Something went wrong. Please email us at daraa.tribes@gmail.com'), 'error');
+                } finally { btn.disabled = false; }
+            });
+        })();
+    </script>
+
+    <!-- Copy the booking email to the clipboard -->
+    <script>
+        document.querySelectorAll('.footer-email__copy').forEach(function(btn) {
+            btn.addEventListener('click', function() {
+                const text = btn.dataset.copy;
+                const done = function() {
+                    btn.classList.add('is-copied');
+                    btn.querySelector('span').textContent = T('Copied');
+                    btn.querySelector('i').className = 'fa-solid fa-check';
+                    setTimeout(function() {
+                        btn.classList.remove('is-copied');
+                        btn.querySelector('span').textContent = T('Copy');
+                        btn.querySelector('i').className = 'fa-regular fa-copy';
+                    }, 1800);
+                };
+                const fallback = function() {
+                    const t = document.createElement('textarea');
+                    t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+                    document.body.appendChild(t); t.select();
+                    try { document.execCommand('copy'); } catch (e) {}
+                    t.remove();
+                    done();
+                };
+                if (navigator.clipboard && window.isSecureContext) {
+                    navigator.clipboard.writeText(text).then(done, fallback);
+                } else {
+                    fallback();
+                }
+            });
+        });
+    </script>
+
+    <!-- Hide the press kit button until the PDF is on the server -->
+    <script>
+        (function() {
+            const pk = document.getElementById('press-kit-link');
+            if (!pk) return;
+            fetch(pk.getAttribute('href'), { method: 'HEAD' })
+                .then(function(r) { if (!r.ok) pk.remove(); })
+                .catch(function() { pk.remove(); });
+        })();
+    </script>
+
+    <!-- Polaroid Lightbox JS -->
+    <script>
+        (function() {
+            const lightbox  = document.getElementById('member-lightbox');
+            const lbImg     = document.getElementById('lightbox-img');
+            const lbName    = document.getElementById('lightbox-name');
+            const lbRole    = document.getElementById('lightbox-role');
+            const lbClose   = document.getElementById('lightbox-close');
+
+            const lbPrev    = document.getElementById('lightbox-prev');
+            const lbNext    = document.getElementById('lightbox-next');
+            const lbDots    = document.getElementById('lightbox-dots');
+            const lbStage   = document.getElementById('lightbox-stage');
+            let gallery = [];
+            let current = 0;
+
+            function show(i, dir) {
+                current = (i + gallery.length) % gallery.length;
+                const card = gallery[current];
+                const apply = function() {
+                    lbImg.src = card.dataset.img;
+                    lbImg.alt = card.dataset.name;
+                    lbName.textContent = card.dataset.name;
+                    lbRole.textContent = card.dataset.role;
+                    // photos without a caption: hide the caption block
+                    lbName.parentElement.style.display = card.dataset.name ? '' : 'none';
+                    lbDots.querySelectorAll('span').forEach(function(d, k) {
+                        d.classList.toggle('active', k === current);
+                    });
+                };
+                if (!dir) { apply(); return; }
+                // slide out, swap photo, slide in from the other side
+                lbImg.animate([
+                    { transform: 'translateX(0)', opacity: 1 },
+                    { transform: 'translateX(' + (-dir * 60) + '%)', opacity: 0 }
+                ], { duration: 220, easing: 'ease-in' }).onfinish = function() {
+                    apply();
+                    lbImg.animate([
+                        { transform: 'translateX(' + (dir * 60) + '%)', opacity: 0 },
+                        { transform: 'translateX(0)', opacity: 1 }
+                    ], { duration: 320, easing: 'cubic-bezier(.22,1,.36,1)' });
+                };
+            }
+
+            function openLightbox(cards, index) {
+                gallery = cards;
+                const multi = gallery.length > 1;
+                lbPrev.style.display = multi ? '' : 'none';
+                lbNext.style.display = multi ? '' : 'none';
+                lbDots.innerHTML = '';
+                lbDots.style.display = multi ? '' : 'none';
+                gallery.forEach(function(_, k) {
+                    const d = document.createElement('span');
+                    d.className = 'lb-dot';
+                    d.addEventListener('click', function(e) {
+                        e.stopPropagation();
+                        if (k !== current) show(k, k > current ? 1 : -1);
+                    });
+                    lbDots.appendChild(d);
+                });
+                show(index);
+                lightbox.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+
+            lbPrev.addEventListener('click', function(e) { e.stopPropagation(); show(current - 1, -1); });
+            lbNext.addEventListener('click', function(e) { e.stopPropagation(); show(current + 1, 1); });
+
+            // swipe on phones
+            let touchX = null;
+            lbStage.addEventListener('touchstart', function(e) { touchX = e.touches[0].clientX; }, { passive: true });
+            lbStage.addEventListener('touchend', function(e) {
+                if (touchX === null || gallery.length < 2) return;
+                const dx = e.changedTouches[0].clientX - touchX;
+                if (Math.abs(dx) > 40) show(current + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+                touchX = null;
+            });
+
+            function closeLightbox() {
+                lightbox.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+
+            // Band polaroid cards
+            const bandCards = Array.from(document.querySelectorAll('.polaroid-card'));
+            bandCards.forEach(function(card, i) {
+                card.addEventListener('click', function() { openLightbox(bandCards, i); });
+            });
+
+            // Summer Tour 2026 gallery: open as a slider of all its photos
+            document.querySelectorAll('.tour-gallery').forEach(function(grid) {
+                const cards = Array.from(grid.querySelectorAll('.gallery-item'));
+                cards.forEach(function(card, i) {
+                    card.addEventListener('click', function() { openLightbox(cards, i); });
+                });
+            });
+
+            // Close on button
+            lbClose.addEventListener('click', closeLightbox);
+
+            // Close on backdrop click
+            lightbox.addEventListener('click', function(e) {
+                if (e.target === lightbox) closeLightbox();
+            });
+
+            // Close on Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape') closeLightbox();
+                if (!lightbox.classList.contains('active') || gallery.length < 2) return;
+                if (e.key === 'ArrowRight') show(current + 1, 1);
+                if (e.key === 'ArrowLeft') show(current - 1, -1);
+            });
+        })();
+    </script>
+
+    <!-- Theme Toggle JS -->
+    <script>
+        // Check for saved theme preference or use system preference
+        const isDarkMode = localStorage.getItem('theme') === 'dark' || !('theme' in localStorage);
+        
+        if (isDarkMode) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+
+        function updateIcons() {
+            const isDark = document.documentElement.classList.contains('dark');
+            const icons = [document.getElementById('theme-icon'), document.getElementById('theme-icon-mobile')];
+            icons.forEach(icon => {
+                if(icon) {
+                    if(isDark) {
+                        icon.classList.remove('fa-moon');
+                        icon.classList.add('fa-sun');
+                    } else {
+                        icon.classList.remove('fa-sun');
+                        icon.classList.add('fa-moon');
+                    }
+                }
+            });
+        }
+
+        // Initialize icons on load
+        document.addEventListener('DOMContentLoaded', updateIcons);
+
+        function toggleTheme() {
+            document.documentElement.classList.toggle('dark');
+            updateIcons();
+            if (document.documentElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+            } else {
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        const btnDesktop = document.getElementById('theme-toggle');
+        const btnMobile = document.getElementById('theme-toggle-mobile');
+        
+        if(btnDesktop) btnDesktop.addEventListener('click', toggleTheme);
+        if(btnMobile) btnMobile.addEventListener('click', toggleTheme);
+    </script>
+</body>
+
+</html>
