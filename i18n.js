@@ -3,7 +3,7 @@
    looked up in FR (exact match), then a few patterns handle dates, countries and
    counts in the History timeline. The English text is kept on each node, so the
    switch works both ways without a reload.
-   Language choice: ?lang=fr|en, then the saved choice, then the browser language. */
+   Language choice: ?lang=fr|en, then the visitor's saved choice, else English. */
 (function () {
     const FR = {
         // Navigation & hero
@@ -214,7 +214,7 @@
         const q = (location.search.match(/[?&]lang=(fr|en)\b/) || [])[1];
         if (q) return q;
         try { const s = localStorage.getItem('dt-lang'); if (s === 'fr' || s === 'en') return s; } catch (e) {}
-        return /^fr\b/i.test(navigator.language || '') ? 'fr' : 'en';
+        return 'en';
     }
 
     function init() {
